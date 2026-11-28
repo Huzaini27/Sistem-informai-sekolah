@@ -1,0 +1,10 @@
+{
+  "description": "Portal SMA Negeri 1 Gerung gives students access to class schedules, announcements, notifications, student records, and profile tools in one place.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
